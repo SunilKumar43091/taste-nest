@@ -1,0 +1,62 @@
+.wrapper {
+  display: flex;
+  gap: 20px;
+  padding: 0px 15px 30px 15px;
+  justify-content: center;
+}
+
+/* CARD */
+.card {
+  position: relative;
+  padding: 30px 50px;
+  border-radius: 14px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid #ddd;
+
+  &:hover{
+    border-color: #F3274C;
+  }
+
+  .icon {
+    font-size: 24px;
+    margin-bottom: 5px;
+  }
+
+  p {
+    font-size: 14px;
+    font-weight: 500;
+     transition: all 0.3s ease;
+
+    &:hover{
+      color: #F3274C;
+    }
+  }
+
+  &:hover {
+    transform: translateY(-4px);
+  }
+}
+
+/* ACTIVE CARD */
+.active {
+  background: #F3274C;
+  color: #fff;
+  border: none;
+}
+
+/* 🔻 Bottom notch (triangle effect) */
+.active::after {
+content: "";
+    border-top: 30px solid #f3274c;
+    border-left: 30px solid #0000;
+    border-right: 30px solid #0000;
+    width: 0;
+    height: 0;
+    position: absolute;
+    bottom: 0px;
+    left: 50%;
+    top: 98%;
+    transform: translate(-50%, -50%);
+}

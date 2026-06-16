@@ -1,0 +1,58 @@
+@charset "UTF-8";
+.wrapper {
+  display: flex;
+  gap: 20px;
+  padding: 0px 15px 30px 15px;
+  justify-content: center;
+}
+
+/* CARD */
+.card {
+  position: relative;
+  padding: 30px 50px;
+  border-radius: 14px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border: 2px solid #ddd;
+}
+.card:hover {
+  border-color: #F3274C;
+}
+.card .icon {
+  font-size: 24px;
+  margin-bottom: 5px;
+}
+.card p {
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.card p:hover {
+  color: #F3274C;
+}
+.card:hover {
+  transform: translateY(-4px);
+}
+
+/* ACTIVE CARD */
+.active {
+  background: #F3274C;
+  color: #fff;
+  border: none;
+}
+
+/* 🔻 Bottom notch (triangle effect) */
+.active::after {
+  content: "";
+  border-top: 30px solid #f3274c;
+  border-left: 30px solid rgba(0, 0, 0, 0);
+  border-right: 30px solid rgba(0, 0, 0, 0);
+  width: 0;
+  height: 0;
+  position: absolute;
+  bottom: 0px;
+  left: 50%;
+  top: 98%;
+  transform: translate(-50%, -50%);
+}/*# sourceMappingURL=CategoryTabs.module.css.map */
